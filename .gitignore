@@ -1,0 +1,15 @@
+# CIFAR-10 downloads and checkpoints
+data/
+checkpoints/
+*.pth
+*.pt
+
+# Experiment logs and environment files
+wandb/
+outputs/
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.log
