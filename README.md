@@ -1,6 +1,8 @@
 # CIFAR-10 Image Classification with CNNs
 
-**CSCI 680 · Deep Learning · October 2025**
+**CSCI 680: Deep Learning**
+
+**Project Date: October 2025**  
 
 ## Overview
 
